@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Dream Decor Springfield | Buy Dressers Online – Bedroom Furniture MA & CT</title>
+<meta name="description" content="Shop premium dressers and bedroom furniture at Dream Decor Springfield. Family-owned since 2007, serving Massachusetts and Connecticut with stylish, affordable dressers and bedroom sets."/>
+<meta name="keywords" content="buy dressers online, Dream Decor Furniture, bedroom furniture Springfield MA, dresser shop Massachusetts"/>
+<link rel="icon" href="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" type="image/png"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,300;1,9..144,400&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  :root {
+    --bg:       #f5f2ee;
+    --surface:  #ffffff;
+    --ink:      #141210;
+    --deep:     #1e1a14;
+    --umber:    #3b2f1e;
+    --clay:     #a0623a;
+    --clay-lt:  #c07a4e;
+    --dust:     #e6ddd3;
+    --fog:      #f0ebe4;
+    --pine:     #5a7a5e;
+    --border:   rgba(59,47,30,0.13);
+    --sh:       0 6px 36px rgba(20,18,16,0.10);
+    --sh-lg:    0 18px 64px rgba(20,18,16,0.14);
+    --ease:     0.36s cubic-bezier(0.4,0,0.2,1);
+  }
+  *,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Sora',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;overflow-x:hidden}
+  h1,h2,h3,h4{font-family:'Fraunces',serif;line-height:1.15}
+  a{text-decoration:none;color:inherit}
+  img{display:block;max-width:100%}
+
+  /* ── ANNOUNCEMENT ── */
+  .ann{background:var(--umber);color:rgba(245,242,238,0.85);text-align:center;padding:9px 20px;font-size:12px;letter-spacing:0.09em;font-weight:500}
+  .ann b{color:var(--clay-lt)}
+
+  /* ── HEADER ── */
+  header{position:sticky;top:0;z-index:1000;background:rgba(245,242,238,0.97);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);transition:box-shadow var(--ease)}
+  header.scrolled{box-shadow:0 3px 24px rgba(20,18,16,0.09)}
+  .hd{max-width:1300px;margin:0 auto;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:72px;gap:24px}
+  .logo img{height:48px;width:auto;object-fit:contain}
+  nav{display:flex;gap:30px;align-items:center}
+  nav a{font-size:13px;font-weight:500;letter-spacing:0.04em;color:var(--deep);position:relative;transition:color var(--ease)}
+  nav a::after{content:'';position:absolute;bottom:-2px;left:0;width:0;height:1.5px;background:var(--clay);transition:width var(--ease)}
+  nav a:hover{color:var(--clay)}
+  nav a:hover::after{width:100%}
+  .hd-r{display:flex;gap:10px;align-items:center;flex-shrink:0}
+  .btn{display:inline-block;border-radius:2px;font-weight:600;letter-spacing:0.07em;text-transform:uppercase;font-size:12px;transition:all var(--ease);cursor:pointer}
+  .btn-s{background:var(--clay);color:#fff;padding:11px 20px;border:none}
+  .btn-s:hover{background:var(--umber);transform:translateY(-1px)}
+  .btn-o{border:1.5px solid var(--deep);color:var(--deep);padding:10px 18px;background:transparent}
+  .btn-o:hover{background:var(--deep);color:var(--bg)}
+  .ham{display:none;flex-direction:column;gap:5px;cursor:pointer}
+  .ham span{width:25px;height:2px;background:var(--deep);border-radius:2px;transition:var(--ease)}
+
+  /* ── HERO ── */
+  .hero{min-height:100vh;display:flex;align-items:center;background:var(--deep);position:relative;overflow:hidden}
+  .h-bg{position:absolute;inset:0;background:linear-gradient(118deg,#0d0b08 0%,#1a1409 30%,#271b0d 60%,#342310 100%)}
+  .h-glow{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 35%,rgba(160,98,58,0.2) 0%,transparent 52%),radial-gradient(ellipse at 10% 75%,rgba(192,122,78,0.12) 0%,transparent 44%)}
+  .h-lines{position:absolute;inset:0;background-image:repeating-linear-gradient(0deg,transparent,transparent 59px,rgba(160,98,58,0.04) 60px),repeating-linear-gradient(90deg,transparent,transparent 59px,rgba(160,98,58,0.04) 60px)}
+  .h-wrap{position:relative;z-index:2;max-width:1300px;margin:0 auto;padding:120px 40px 96px;display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center;width:100%}
+  .h-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(160,98,58,0.13);border:1px solid rgba(160,98,58,0.27);color:var(--clay-lt);padding:7px 15px;border-radius:40px;font-size:11px;letter-spacing:0.17em;text-transform:uppercase;font-weight:600;margin-bottom:24px}
+  .h-badge i{width:6px;height:6px;background:var(--clay-lt);border-radius:50%;animation:pulse 2s infinite}
+  @keyframes pulse{0%,100%{opacity:1}50%{opacity:0.35}}
+  .hero h1{font-size:clamp(42px,5.2vw,74px);color:var(--bg);font-weight:400;margin-bottom:20px}
+  .hero h1 em{font-style:italic;color:var(--clay-lt)}
+  .h-sub{color:rgba(245,242,238,0.62);font-size:16px;max-width:450px;margin-bottom:40px;font-weight:300;line-height:1.88}
+  .h-ctas{display:flex;gap:13px;flex-wrap:wrap}
+  .h-main{background:var(--clay);color:#fff;padding:15px 32px;font-size:12.5px;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;border-radius:2px;transition:all var(--ease)}
+  .h-main:hover{background:var(--clay-lt);transform:translateY(-2px);box-shadow:0 10px 30px rgba(160,98,58,0.36)}
+  .h-ghost{border:1px solid rgba(245,242,238,0.27);color:var(--bg);padding:14px 32px;font-size:12.5px;font-weight:500;letter-spacing:0.07em;text-transform:uppercase;border-radius:2px;transition:all var(--ease)}
+  .h-ghost:hover{background:rgba(245,242,238,0.08);border-color:rgba(245,242,238,0.55)}
+  .h-stats{display:flex;gap:34px;margin-top:50px;padding-top:34px;border-top:1px solid rgba(245,242,238,0.1)}
+  .hs-n{font-family:'Fraunces',serif;font-size:34px;font-weight:500;color:var(--clay-lt);line-height:1}
+  .hs-l{font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,242,238,0.42);margin-top:4px;font-weight:500}
+
+  /* Hero mosaic */
+  .h-mosaic{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 1fr;gap:8px;height:540px}
+  .hm-tall{grid-row:span 2;border-radius:4px;overflow:hidden}
+  .hm-tall img,.hm-sm img{width:100%;height:100%;object-fit:cover;transition:transform 7s ease}
+  .h-mosaic:hover .hm-tall img,.h-mosaic:hover .hm-sm img{transform:scale(1.05)}
+  .hm-sm{border-radius:4px;overflow:hidden}
+  .hm-accent{background:var(--clay);border-radius:4px;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+  .hm-accent span{font-family:'Fraunces',serif;font-size:36px;font-weight:500;color:#fff;line-height:1}
+  .hm-accent small{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.65);font-weight:600}
+
+  /* ── CATS ── */
+  .cats{background:var(--dust);border-bottom:1px solid var(--border)}
+  .cats-in{max-width:1300px;margin:0 auto;padding:0 40px;display:flex;justify-content:center}
+  .cat{display:flex;align-items:center;gap:9px;padding:17px 30px;font-size:12px;font-weight:600;letter-spacing:0.09em;text-transform:uppercase;color:var(--umber);border-right:1px solid var(--border);transition:all var(--ease);cursor:pointer}
+  .cat:first-child{border-left:1px solid var(--border)}
+  .cat:hover{background:var(--umber);color:var(--bg)}
+  .ci{font-size:16px}
+
+  /* ── SECTION LAYOUT ── */
+  .sec{padding:96px 0}
+  .wrap{max-width:1300px;margin:0 auto;padding:0 40px}
+  .sh{text-align:center;margin-bottom:58px}
+  .tag{display:inline-block;font-size:10.5px;letter-spacing:0.2em;text-transform:uppercase;color:var(--clay);font-weight:600;padding:5px 13px;border:1px solid rgba(160,98,58,0.27);border-radius:40px;margin-bottom:13px}
+  .sh h2{font-size:clamp(28px,3.6vw,48px);font-weight:400;color:var(--deep);margin-bottom:16px}
+  .sh h2 em{font-style:italic;color:var(--clay)}
+  .div{width:50px;height:2px;background:linear-gradient(90deg,var(--clay),var(--clay-lt));margin:0 auto}
+
+  /* ── ABOUT ── */
+  .about{background:var(--bg)}
+  .ab-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+  .ab-img{position:relative;border-radius:4px;overflow:hidden;box-shadow:var(--sh-lg)}
+  .ab-img img{width:100%;height:530px;object-fit:cover;transition:transform var(--ease)}
+  .ab-img:hover img{transform:scale(1.04)}
+  .ab-bdg{position:absolute;top:26px;right:-16px;background:var(--deep);color:var(--bg);padding:15px 20px;text-align:center;box-shadow:var(--sh);border-radius:4px}
+  .ab-bdg .n{font-family:'Fraunces',serif;font-size:36px;font-weight:500;color:var(--clay-lt);line-height:1}
+  .ab-bdg .l{font-size:10px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(245,242,238,0.52);margin-top:4px}
+  .ab-acc{position:absolute;bottom:-14px;right:-14px;width:110px;height:110px;background:var(--clay);border-radius:4px;z-index:-1}
+  .ab-t .tag{display:inline-block}
+  .ab-t h2{font-size:clamp(24px,3vw,42px);font-weight:400;margin-bottom:24px;color:var(--deep);text-align:left}
+  .ab-t h2 em{font-style:italic;color:var(--clay)}
+  .ab-t p{font-size:15px;color:#5e5650;line-height:1.94;margin-bottom:17px;font-weight:300}
+  .ab-t a{color:var(--clay);font-weight:500;border-bottom:1px solid rgba(160,98,58,0.28);transition:border-color var(--ease)}
+  .ab-t a:hover{border-color:var(--clay)}
+  .chips{display:flex;gap:20px;margin-top:28px;flex-wrap:wrap}
+  .chip{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--umber)}
+  .chip::before{content:'✓';width:21px;height:21px;background:rgba(160,98,58,0.1);color:var(--clay);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:10.5px;font-weight:800;flex-shrink:0}
+
+  /* ── PRODUCTS ── */
+  .products{background:var(--fog)}
+  .pg{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+  .pc{background:var(--surface);border-radius:4px;overflow:hidden;border:1px solid var(--border);transition:all var(--ease);cursor:pointer}
+  .pc:hover{box-shadow:var(--sh);transform:translateY(-4px)}
+  .pc-img{position:relative;overflow:hidden;aspect-ratio:4/3}
+  .pc-img img{width:100%;height:100%;object-fit:cover;transition:transform var(--ease)}
+  .pc:hover .pc-img img{transform:scale(1.07)}
+  .pc-ov{position:absolute;inset:0;background:rgba(20,18,16,0.46);display:flex;align-items:center;justify-content:center;opacity:0;transition:opacity var(--ease)}
+  .pc:hover .pc-ov{opacity:1}
+  .pc-ov a{background:var(--bg);color:var(--deep);padding:10px 20px;font-size:11px;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;border-radius:2px;transition:all 0.18s}
+  .pc-ov a:hover{background:var(--clay);color:#fff}
+  .pc-info{padding:17px}
+  .pc-cat{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;color:var(--clay);font-weight:600;margin-bottom:4px}
+  .pc-name{font-family:'Fraunces',serif;font-size:16.5px;font-weight:500;color:var(--deep);line-height:1.3;margin-bottom:7px}
+  .pc-lbl{display:inline-block;background:rgba(90,122,94,0.11);color:var(--pine);font-size:9.5px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;padding:3px 9px;border-radius:40px}
+
+  /* ── CTA BAND ── */
+  .cband{background:linear-gradient(128deg,var(--deep) 0%,var(--umber) 100%);position:relative;overflow:hidden}
+  .cband::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 80% 50%,rgba(160,98,58,0.14) 0%,transparent 55%)}
+  .cc{max-width:1300px;margin:0 auto;padding:74px 40px;text-align:center;position:relative}
+  .cc h2{font-size:clamp(28px,4vw,52px);color:var(--bg);font-weight:400;margin-bottom:16px}
+  .cc h2 em{font-style:italic;color:var(--clay-lt)}
+  .cc p{color:rgba(245,242,238,0.66);font-size:16px;max-width:500px;margin:0 auto 36px;font-weight:300;line-height:1.82}
+  .cbtns{display:flex;gap:13px;justify-content:center;flex-wrap:wrap}
+  .cb-l{background:var(--bg);color:var(--deep);padding:14px 36px;font-size:12.5px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;border-radius:2px;transition:all var(--ease)}
+  .cb-l:hover{background:var(--clay-lt);color:#fff}
+  .cb-g{border:1.5px solid rgba(245,242,238,0.33);color:var(--bg);padding:13px 36px;font-size:12.5px;font-weight:600;letter-spacing:0.08em;text-transform:uppercase;border-radius:2px;transition:all var(--ease)}
+  .cb-g:hover{background:rgba(245,242,238,0.09);border-color:rgba(245,242,238,0.62)}
+
+  /* ── TESTIMONIALS ── */
+  .testi{background:var(--surface)}
+  .cw{position:relative;overflow:hidden}
+  .ct{display:flex;gap:20px;transition:transform 0.58s cubic-bezier(0.25,0.46,0.45,0.94)}
+  .rc{flex:0 0 calc(33.333% - 14px);background:var(--fog);border:1px solid var(--border);border-radius:4px;padding:32px;transition:all var(--ease)}
+  .rc:hover{box-shadow:var(--sh);transform:translateY(-3px)}
+  .rq{font-family:'Fraunces',serif;font-size:50px;color:var(--clay);line-height:1;margin-bottom:12px;opacity:0.33}
+  .rs{display:flex;gap:3px;margin-bottom:13px}
+  .rs span{color:#c9a135;font-size:14.5px}
+  .rt{font-size:14px;color:#665e57;line-height:1.84;margin-bottom:20px;font-weight:300;font-style:italic}
+  .rv{display:flex;align-items:center;gap:11px;border-top:1px solid var(--border);padding-top:17px}
+  .rv-a{width:40px;height:40px;border-radius:50%;background:var(--clay);display:flex;align-items:center;justify-content:center;font-family:'Fraunces',serif;font-size:17px;color:#fff;font-weight:500;flex-shrink:0}
+  .rv-n{font-weight:600;font-size:13px;color:var(--deep)}
+  .rv-l{font-size:11px;color:#9a8e85;margin-top:2px}
+  .rv-src{margin-left:auto;font-size:9px;letter-spacing:0.1em;text-transform:uppercase;color:var(--pine);font-weight:600;background:rgba(90,122,94,0.1);padding:3px 8px;border-radius:40px;white-space:nowrap}
+  .cctrl{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:42px}
+  .cbtn{width:44px;height:44px;border:1.5px solid var(--border);background:var(--surface);border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:16px;color:var(--deep);transition:all var(--ease)}
+  .cbtn:hover{background:var(--clay);color:#fff;border-color:var(--clay)}
+  .cdots{display:flex;gap:7px}
+  .dot{width:7px;height:7px;border-radius:50%;background:var(--border);cursor:pointer;transition:all var(--ease)}
+  .dot.active{background:var(--clay);width:21px;border-radius:4px}
+
+  /* ── ABOUT 2 ── */
+  .about2{background:var(--fog)}
+  .ab2-g{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+
+  /* ── WHY ── */
+  .why{background:var(--deep)}
+  .why .sh h2{color:var(--bg)}
+  .why .tag{color:var(--clay-lt);border-color:rgba(160,98,58,0.24)}
+  .wg{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.07);border-radius:4px;overflow:hidden}
+  .wi{background:rgba(20,18,16,0.5);padding:40px 26px;text-align:center;transition:background var(--ease);position:relative;overflow:hidden}
+  .wi::after{content:'';position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:0;height:3px;background:var(--clay);transition:width var(--ease)}
+  .wi:hover{background:rgba(160,98,58,0.07)}
+  .wi:hover::after{width:52%}
+  .wi-i{width:58px;height:58px;background:rgba(160,98,58,0.1);border:1px solid rgba(160,98,58,0.17);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:25px;margin:0 auto 20px;transition:all var(--ease)}
+  .wi:hover .wi-i{background:rgba(160,98,58,0.18);transform:scale(1.1)}
+  .wi h3{font-size:18.5px;font-weight:500;color:var(--bg);margin-bottom:10px}
+  .wi p{font-size:13px;color:rgba(245,242,238,0.48);line-height:1.82;font-weight:300}
+
+  /* ── CTA 2 ── */
+  .c2w{max-width:1300px;margin:0 auto;padding:72px 40px;display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center}
+  .c2w h2{font-size:clamp(24px,3vw,42px);color:var(--bg);font-weight:400;margin-bottom:10px}
+  .c2w h2 em{font-style:italic;color:var(--clay-lt)}
+  .c2w p{color:rgba(245,242,238,0.58);font-size:15px;font-weight:300;line-height:1.72}
+  .c2b{display:flex;gap:11px;flex-wrap:wrap;align-items:center}
+
+  /* ── NAP ── */
+  .nap{background:var(--bg)}
+  .nap-g{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .nap-info h3{font-family:'Fraunces',serif;font-size:21px;font-weight:500;color:var(--deep);margin-bottom:26px;padding-bottom:13px;border-bottom:1px solid var(--border)}
+  .nd{display:flex;gap:13px;align-items:flex-start;margin-bottom:20px}
+  .nd-ic{width:36px;height:36px;background:rgba(160,98,58,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:14px;flex-shrink:0}
+  .nd-t strong{display:block;font-size:10.5px;letter-spacing:0.1em;text-transform:uppercase;color:var(--clay);font-weight:600;margin-bottom:3px}
+  .nd-t span{font-size:14px;color:var(--deep);line-height:1.5}
+  .nd-t a{color:var(--clay);transition:opacity var(--ease)}
+  .nd-t a:hover{opacity:0.72}
+  .hg{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:5px}
+  .hr{display:flex;justify-content:space-between;font-size:12px;padding:5px 0;border-bottom:1px solid rgba(59,47,30,0.07);color:var(--deep)}
+  .hr .d{font-weight:500}
+  .hr .t{color:#7a6e65}
+  .nsoc{display:flex;gap:9px;margin-top:24px}
+  .sl{width:36px;height:36px;background:var(--deep);color:var(--bg);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12.5px;transition:all var(--ease);font-weight:700}
+  .sl:hover{background:var(--clay);transform:translateY(-2px)}
+  .map-box{border-radius:4px;overflow:hidden;box-shadow:var(--sh);border:1px solid var(--border)}
+  .map-box iframe{display:block}
+
+  /* ── FAQs ── */
+  .faqs{background:var(--fog)}
+  .fq-g{display:grid;grid-template-columns:1fr 1fr;gap:13px;max-width:1040px;margin:0 auto}
+  .fi{background:var(--bg);border:1px solid var(--border);border-radius:4px;overflow:hidden;transition:box-shadow var(--ease)}
+  .fi:hover{box-shadow:var(--sh)}
+  .fq{padding:19px 21px;display:flex;align-items:center;justify-content:space-between;gap:13px;cursor:pointer;font-size:14px;font-weight:600;color:var(--deep);transition:color var(--ease);user-select:none}
+  .fq:hover,.fi.open .fq{color:var(--clay)}
+  .ft{width:25px;height:25px;background:rgba(160,98,58,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:13.5px;color:var(--clay);transition:all var(--ease)}
+  .fi.open .ft{background:var(--clay);color:#fff;transform:rotate(45deg)}
+  .fa{max-height:0;overflow:hidden;transition:max-height 0.38s ease,padding 0.28s ease;padding:0 21px;font-size:13px;color:#6b6058;line-height:1.84;font-weight:300}
+  .fi.open .fa{max-height:200px;padding:0 21px 17px}
+
+  /* ── FOOTER ── */
+  footer{background:var(--deep);color:var(--bg)}
+  .fm{max-width:1300px;margin:0 auto;padding:72px 40px 52px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:52px}
+  .fb img{height:44px;width:auto;margin-bottom:16px;filter:brightness(2)}
+  .fb p{font-size:13px;color:rgba(245,242,238,0.48);line-height:1.82;font-weight:300;margin-bottom:20px}
+  .fsoc{display:flex;gap:9px}
+  .fsoc a{width:33px;height:33px;border:1px solid rgba(245,242,238,0.17);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:12px;color:rgba(245,242,238,0.52);transition:all var(--ease);font-weight:700}
+  .fsoc a:hover{background:var(--clay);border-color:var(--clay);color:#fff}
+  .fc h4{font-size:11.5px;letter-spacing:0.13em;text-transform:uppercase;color:var(--clay-lt);font-weight:600;margin-bottom:20px;font-family:'Sora',sans-serif}
+  .fc ul{list-style:none}
+  .fc ul li{margin-bottom:9px}
+  .fc ul li a{font-size:13px;color:rgba(245,242,238,0.48);transition:color var(--ease);font-weight:300}
+  .fc ul li a:hover{color:var(--clay-lt)}
+  .fhr{display:flex;justify-content:space-between;font-size:12px;color:rgba(245,242,238,0.48);padding:4px 0;border-bottom:1px solid rgba(245,242,238,0.05);font-weight:300}
+  .fbot{border-top:1px solid rgba(245,242,238,0.08);padding:21px 40px;display:flex;justify-content:space-between;align-items:center;gap:16px;max-width:1300px;margin:0 auto;font-size:12px;color:rgba(245,242,238,0.3)}
+  .fbot a{color:rgba(245,242,238,0.48);transition:color var(--ease)}
+  .fbot a:hover{color:var(--clay-lt)}
+
+  /* ── BACK TO TOP ── */
+  .btt{position:fixed;bottom:28px;right:28px;width:44px;height:44px;background:var(--clay);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:18px;box-shadow:0 6px 20px rgba(160,98,58,0.36);cursor:pointer;opacity:0;pointer-events:none;transition:all var(--ease);z-index:999;text-decoration:none}
+  .btt.visible{opacity:1;pointer-events:all}
+  .btt:hover{background:var(--umber);transform:translateY(-3px)}
+
+  /* ── REVEAL ── */
+  .reveal{opacity:0;transform:translateY(20px);transition:opacity 0.66s ease,transform 0.66s ease}
+  .reveal.visible{opacity:1;transform:translateY(0)}
+
+  /* ── RESPONSIVE ── */
+  @media(max-width:1100px){
+    .pg{grid-template-columns:repeat(3,1fr)}
+    .wg{grid-template-columns:repeat(2,1fr)}
+    .fm{grid-template-columns:1fr 1fr}
+  }
+  @media(max-width:860px){
+    .hd{padding:0 24px}
+    nav{display:none}
+    .ham{display:flex}
+    .h-wrap{grid-template-columns:1fr;gap:36px;padding:100px 24px 76px}
+    .h-mosaic{height:300px}
+    .ab-g,.ab2-g,.nap-g{grid-template-columns:1fr;gap:36px}
+    .ab-bdg{right:12px}
+    .pg{grid-template-columns:repeat(2,1fr)}
+    .wg{grid-template-columns:1fr 1fr}
+    .c2w{grid-template-columns:1fr;text-align:center}
+    .fq-g{grid-template-columns:1fr}
+    .fm{grid-template-columns:1fr 1fr;gap:32px;padding:52px 24px 36px}
+    .fbot{flex-direction:column;text-align:center}
+    .wrap{padding:0 24px}
+    .cats-in{overflow-x:auto;justify-content:flex-start;padding:0 24px}
+    .cat{white-space:nowrap;flex-shrink:0}
+    .rc{flex:0 0 100%}
+  }
+  @media(max-width:560px){
+    .pg{grid-template-columns:1fr}
+    .wg{grid-template-columns:1fr}
+    .fm{grid-template-columns:1fr}
+    .h-mosaic{display:none}
+    .ab-img img{height:340px}
+    .h-stats{gap:20px}
+  }
+
+  @keyframes fadeUp{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+  @keyframes fadeIn{from{opacity:0}to{opacity:1}}
+</style>
+</head>
+<body>
+
+<!-- Announcement -->
+<div class="ann">🚪 Visit our showroom 7 days a week &nbsp;·&nbsp; <b>Free delivery on orders $500+</b> &nbsp;·&nbsp; Serving MA & CT since 2007 &nbsp;·&nbsp; 756 State St, Springfield, MA</div>
+
+<!-- HEADER -->
+<header id="hdr">
+  <div class="hd">
+    <a href="https://dreamdecor.com/" class="logo" aria-label="Dream Decor Springfield Home">
+      <img src="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" alt="Dream Decor Springfield – Furniture Shop"/>
+    </a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About Us</a>
+      <a href="#products">Dressers</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#why">Why Us</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#nap">Contact</a>
+    </nav>
+    <div class="hd-r">
+      <a href="tel:+14137470300" class="btn btn-o">☎ (413) 747-0300</a>
+      <a href="https://dreamdecor.com/" class="btn btn-s" target="_blank" rel="noopener">Shop Online</a>
+    </div>
+    <div class="ham" id="ham" role="button" tabindex="0" aria-label="Menu"><span></span><span></span><span></span></div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="h-bg"></div>
+  <div class="h-glow"></div>
+  <div class="h-lines"></div>
+  <div class="h-wrap">
+    <div style="animation:fadeUp 0.88s ease both;">
+      <div class="h-badge"><i></i>Est. 2007 · Springfield, MA</div>
+      <h1>Beautiful Dressers for <em>Your Dream Bedroom</em></h1>
+      <p class="h-sub">Discover elegantly crafted dressers and bedroom furniture at Dream Decor Springfield — where quality storage meets timeless style, at a price your family deserves.</p>
+      <div class="h-ctas">
+        <a href="https://dreamdecor.com/collections/dresser" class="h-main" target="_blank" rel="noopener">Shop Dressers Online</a>
+        <a href="tel:+14137470300" class="h-ghost">Call Our Showroom</a>
+      </div>
+      <div class="h-stats">
+        <div><div class="hs-n">18+</div><div class="hs-l">Years in Business</div></div>
+        <div><div class="hs-n">5K+</div><div class="hs-l">Families Served</div></div>
+        <div><div class="hs-n">2</div><div class="hs-l">States Covered</div></div>
+      </div>
+    </div>
+    <div class="h-mosaic" style="animation:fadeIn 1.1s 0.3s ease both;">
+      <div class="hm-tall">
+        <img src="https://dreamdecor.com/cdn/shop/files/GLAM_1500_975.jpg?v=1771246360&width=500" alt="Glam Dresser from Dream Decor Springfield"/>
+      </div>
+      <div class="hm-sm">
+        <img src="https://dreamdecor.com/cdn/shop/files/olivia-dresser-in-white_qb13586811_5_dfb7c19e-4368-4784-bb35-3e3332d01d03.jpg?v=1760596444&width=500" alt="Olivia Dresser White"/>
+      </div>
+      <div class="hm-accent">
+        <span>18+</span>
+        <small>Years of Trust</small>
+      </div>
+      <div class="hm-sm">
+        <img src="https://dreamdecor.com/cdn/shop/files/Dreamur6DrawerDresser_0004_B351-31-10x8-CROP_1.jpg?v=1752252429&width=500" alt="Dreamur Dresser"/>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CATEGORIES -->
+<div class="cats" aria-label="Product categories">
+  <div class="cats-in">
+    <a href="" class="cat" target="_blank" rel="noopener"><span class="ci">🛋️</span>Living Room</a>
+    <a href="" class="cat" target="_blank" rel="noopener"><span class="ci">🍽️</span>Dining Room</a>
+    <a href="" class="cat" target="_blank" rel="noopener"><span class="ci">🛏️</span>Bedroom</a>
+    <a href="" class="cat" target="_blank" rel="noopener"><span class="ci">💤</span>Mattresses</a>
+    <a href="" class="cat" target="_blank" rel="noopener"><span class="ci">🏠</span>Rugs</a>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="sec about" id="about" aria-labelledby="ab-h">
+  <div class="wrap">
+    <div class="ab-g reveal">
+      <div class="ab-img">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipNSZqixYnk1GORBlxLgOzk6I4QiVenJJVqYjZQN=w243-h244-n-k-no-nu" alt="Bedroom furniture and dressers at Dream Decor Springfield showroom"/>
+        <div class="ab-bdg"><div class="n">18+</div><div class="l">Years of Trust</div></div>
+        <div class="ab-acc"></div>
+      </div>
+      <div class="ab-t">
+        <span class="tag">Our Story</span>
+        <h2 id="ab-h">Crafting Organized, Beautiful Bedrooms <em>Since 2007</em></h2>
+        <p>Dream Decor Springfield was founded with one simple conviction: every family in Massachusetts and Connecticut deserves a bedroom that feels like a true sanctuary. Since opening our doors in 2007, our family-owned showroom at 756 State St has become the trusted destination for homeowners who want stylish, well-built bedroom furniture without paying inflated retail prices. Our carefully curated dresser collection is a perfect example of that commitment — from sleek modern six-drawer designs to elegant glam-style pieces, we stock the styles that genuinely elevate a bedroom's look and function. When you <a href="https://dreamdecor.com/collections/dresser" rel="dofollow" title="Buy Modern dresser online
+">Buy Modern dresser online
+</a> or visit our showroom, you benefit from expert guidance rooted in nearly two decades of hands-on furniture experience.</p>
+        <p>What has kept our customers returning for 18 years is the genuine care that runs through every part of the Dream Decor experience. Our showroom team doesn't just point you to the product — they take the time to understand your space, your storage needs, your aesthetic preferences, and your budget before making a single suggestion. Whether you're redesigning an entire master bedroom or simply upgrading a single piece of furniture, we treat every purchase with the same level of attention and respect. We deliver professionally throughout Massachusetts and Connecticut, and our team ensures your new dresser is positioned and set up exactly where you want it. At Dream Decor, we're not just selling furniture — we're helping you create a home that truly reflects who you are.</p>
+        <div class="chips">
+          <div class="chip">Family-Owned</div>
+          <div class="chip">Since 2007</div>
+          <div class="chip">MA & CT Delivery</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="sec products" id="products" aria-labelledby="pr-h">
+  <div class="wrap">
+    <div class="sh reveal">
+      <span class="tag">Featured Dressers</span>
+      <h2 id="pr-h">Storage Meets Style in Every <em>Dresser We Carry</em></h2>
+      <div class="div"></div>
+    </div>
+    <div class="pg">
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/GLAM_1500_975.jpg?v=1771246360&width=500" alt="Glam Dresser bedroom furniture"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Glam Dresser</div>
+          <span class="pc-lbl">New Arrival</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/OPTIMUS-BRWNBLK-DR-2.jpg?v=1768283555&width=500" alt="Optimus Dresser brown black"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Optimus Dresser</div>
+          <span class="pc-lbl">Best Seller</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/olivia-dresser-in-white_qb13586811_5_dfb7c19e-4368-4784-bb35-3e3332d01d03.jpg?v=1760596444&width=500" alt="Olivia Dresser in White"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Olivia Dresser</div>
+          <span class="pc-lbl">Popular</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/MistDresser_0001_164231820-164231820-HC10052022_04-2100.jpg?v=1751994153&width=500" alt="Mist Dresser bedroom furniture"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Mist Dresser</div>
+          <span class="pc-lbl">Trending</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/PrendoneaSixDrawerDresser_0000_Pokecut_1747882490236.jpg?v=1747882557&width=500" alt="Prendonea Six Drawer Dresser"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Prendonea Six Drawer Dresser</div>
+          <span class="pc-lbl">Featured</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/CarltonDresser_0004_Carlton6-DrawerDresserBlack_0002_561275_3_800x800copy_800x800_0acedfbc-5ba0-4fcf-bde8-f84692abbeb6.jpg?v=1757368050&width=500" alt="Carlton Dresser Black 6 Drawer"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Carlton Dresser</div>
+          <span class="pc-lbl">Editor's Pick</span>
+        </div>
+      </div>
+
+      <div class="pc reveal">
+        <div class="pc-img">
+          <img src="https://dreamdecor.com/cdn/shop/files/Dreamur6DrawerDresser_0004_B351-31-10x8-CROP_1.jpg?v=1752252429&width=500" alt="Dreamur 6 Drawer Dresser"/>
+          <div class="pc-ov"><a href="https://dreamdecor.com/collections/dresser" target="_blank" rel="noopener">View Details</a></div>
+        </div>
+        <div class="pc-info">
+          <div class="pc-cat">Dressers</div>
+          <div class="pc-name">Dreamur Dresser</div>
+          <span class="pc-lbl">New Arrival</span>
+        </div>
+      </div>
+
+    </div>
+    <div style="text-align:center;margin-top:46px;">
+      <a href="https://dreamdecor.com/collections/dresser" class="btn btn-s" target="_blank" rel="noopener" style="display:inline-block;padding:14px 40px;font-size:12.5px;">View All Dressers</a>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 1 -->
+<div class="cband" aria-label="CTA Banner">
+  <div class="cc reveal">
+    <h2>Organize Your Bedroom <em>in Style</em></h2>
+    <p>A quality dresser is the foundation of a well-organized, beautiful bedroom. Shop our full dresser collection online or visit our Springfield showroom — expert guidance is always included.</p>
+    <div class="cbtns">
+      <a href="" class="cb-l" target="_blank" rel="noopener">Browse Dressers Now</a>
+      <a href="https://www.google.com/maps?cid=2053204815858447116" class="cb-g" target="_blank" rel="noopener">Get Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="sec testi" id="testimonials" aria-labelledby="ts-h">
+  <div class="wrap">
+    <div class="sh reveal">
+      <span class="tag">Customer Reviews</span>
+      <h2 id="ts-h">Bedrooms Transformed, <em>Families Delighted</em></h2>
+      <div class="div"></div>
+    </div>
+    <div class="cw reveal">
+      <div class="ct" id="cTrack">
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">I bought the Olivia Dresser for my daughter's bedroom and it's absolutely gorgeous. The white finish is clean and crisp, the drawers slide perfectly, and it was exactly as pictured online. Dream Decor's team helped me match it with a bed frame too. Our family has been customers for years and we'll never go anywhere else.</p>
+          <div class="rv">
+            <div class="rv-a">J</div>
+            <div><div class="rv-n">Jennifer Walsh</div><div class="rv-l">Springfield, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">Dream Decor is the real deal. I picked up the Carlton six-drawer dresser and I'm blown away by the quality for the price. The delivery team was punctual and careful — they even helped me rearrange the room. The staff in the showroom genuinely knows their furniture and helped me make the right choice without any pressure.</p>
+          <div class="rv">
+            <div class="rv-a">M</div>
+            <div><div class="rv-n">Marcus Powell</div><div class="rv-l">Holyoke, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">I moved into my first apartment and needed a full bedroom setup on a budget. Dream Decor had the best selection and prices in the area. I bought the Mist Dresser and a bed frame — the whole room came together beautifully. The online ordering was seamless and delivery to Hartford was faster than expected. Highly recommend!</p>
+          <div class="rv">
+            <div class="rv-a">N</div>
+            <div><div class="rv-n">Nicole Torres</div><div class="rv-l">Hartford, CT</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">The Glam Dresser we purchased is absolutely stunning — it completely transformed our master bedroom. Dream Decor's team was phenomenal from start to finish, patiently walking us through every option and helping us envision how it would look in our space. This is the kind of local business Springfield should be proud of.</p>
+          <div class="rv">
+            <div class="rv-a">B</div>
+            <div><div class="rv-n">Brenda & Tom Kim</div><div class="rv-l">West Springfield, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">We've been furnishing our home room by room from Dream Decor for three years now. Their dresser collection is consistently fresh and well-priced. We recently got the Dreamur dresser and it's become the centerpiece of our bedroom. The craftsmanship is excellent and it's held up perfectly with daily use. Exceptional family business.</p>
+          <div class="rv">
+            <div class="rv-a">V</div>
+            <div><div class="rv-n">Victor Reyes</div><div class="rv-l">Chicopee, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">Ordered the Prendonea six-drawer dresser online — the process was so simple and the dresser arrived well-packaged and in perfect condition. It looks far more premium than the price suggests. What I love most is that Dream Decor treats every customer like family, not just a sale. I'll be coming back for the matching nightstands soon.</p>
+          <div class="rv">
+            <div class="rv-a">F</div>
+            <div><div class="rv-n">Fatima Al-Hassan</div><div class="rv-l">Agawam, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+        <div class="rc">
+          <div class="rq">"</div>
+          <div class="rs"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="rt">I renovated my entire master bedroom with pieces from Dream Decor and couldn't be more pleased. The Optimus Dresser is solid, stylish, and the drawers are smooth. Their team helped me coordinate the finish with my bed frame and flooring. Delivery was handled with care and everything was set up professionally. Dream Decor is a gem.</p>
+          <div class="rv">
+            <div class="rv-a">H</div>
+            <div><div class="rv-n">Heather Cunningham</div><div class="rv-l">Longmeadow, MA</div></div>
+            <div class="rv-src">Google ★5.0</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+    <div class="cctrl">
+      <button class="cbtn" id="prevB" aria-label="Previous">←</button>
+      <div class="cdots" id="cDots"></div>
+      <button class="cbtn" id="nextB" aria-label="Next">→</button>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT 2 -->
+<section class="sec about2" id="about2" aria-labelledby="ab2-h">
+  <div class="wrap">
+    <div class="ab2-g reveal">
+      <div class="ab-t">
+        <span class="tag">Visit Our Showroom</span>
+        <h2 id="ab2-h">See Every Dresser in Person <em>at Our Springfield Store</em></h2>
+        <p>Nothing replaces the experience of seeing and touching furniture before you buy it, and that's exactly what our <a href="https://www.google.com/maps?cid=2053204815858447116" rel="dofollow" title="Dream Decor Springfield">Dream Decor Springfield</a> showroom offers. Located at 756 State St in the heart of Springfield, our spacious, thoughtfully arranged floor lets you open drawers, feel the wood grain, and compare finishes side by side so you can make a decision you'll feel great about. Our team is always nearby to walk you through dimensions, materials, and styling tips — helping you see exactly how a dresser will fit and function in your bedroom. We believe in making every visit relaxed, informative, and inspiring, which is why so many of our customers drive from across Western Massachusetts and Connecticut to shop with us in person.</p>
+        <p>Of course, we also understand that convenience matters — and that's why we've invested in a seamless online dresser shopping experience at dreamdecor.com. Whether you prefer to browse from home and pick up in store, or have your new dresser delivered straight to your bedroom door, we've got you covered. Our professional delivery service reaches all of Massachusetts and Connecticut, and our team handles every delivery with the same care and attention as if it were going into their own home. Open seven days a week, Dream Decor makes it easy to get the quality bedroom furniture your family deserves — on your schedule, your terms, and your budget.</p>
+        <div class="chips">
+          <div class="chip">7 Days Open</div>
+          <div class="chip">Online Ordering</div>
+          <div class="chip">MA & CT Delivery</div>
+        </div>
+      </div>
+      <div class="ab-img">
+        <img src="https://lh3.googleusercontent.com/p/AF1QipPtP4bF5-Eecua_-jtSitlJfXU74f7P-qVvlGoP=w243-h203-n-k-no-nu" alt="Dream Decor Springfield furniture showroom interior" style="height:530px;object-fit:cover;width:100%;"/>
+        <div class="ab-bdg" style="right:auto;left:-16px;">
+          <div class="n">7</div>
+          <div class="l">Days a Week</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="sec why" id="why" aria-labelledby="why-h">
+  <div class="wrap">
+    <div class="sh reveal">
+      <span class="tag">Our Advantage</span>
+      <h2 id="why-h">The Dream Decor Difference: <em>Quality You Can Trust</em></h2>
+      <div class="div"></div>
+    </div>
+    <div class="wg reveal">
+      <div class="wi">
+        <div class="wi-i">🏡</div>
+        <h3>Family-Owned & Local</h3>
+        <p>As a family business rooted in Springfield since 2007, every decision we make is guided by community values — genuine care, honest pricing, and a commitment to your long-term satisfaction that chain stores simply cannot offer.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-i">🪵</div>
+        <h3>Built to Last Every Day</h3>
+        <p>We select dressers and bedroom furniture built to withstand the real demands of daily family life. From smooth-glide drawer systems to durable finishes, every piece in our showroom is chosen with craftsmanship and longevity as core criteria.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-i">🚚</div>
+        <h3>Professional Delivery Service</h3>
+        <p>Our delivery teams serve all of Massachusetts and Connecticut with care and professionalism. We bring your dresser to your door, set it up in your bedroom, and leave your home clean — so you can start enjoying your space right away.</p>
+      </div>
+      <div class="wi">
+        <div class="wi-i">🎨</div>
+        <h3>Personalized Style Guidance</h3>
+        <p>Choosing the right dresser involves more than picking a color. Our experienced showroom team helps you coordinate finishes, assess sizing, and design a cohesive bedroom aesthetic that feels intentional, beautiful, and uniquely yours.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA 2 -->
+<div class="cband" aria-label="Second CTA">
+  <div class="c2w reveal">
+    <div>
+      <h2>Find Your Perfect <em>Dresser Today</em></h2>
+      <p>Open 7 days a week at 756 State St, Springfield, MA. Visit us in store or shop online and let us deliver quality bedroom storage straight to your door.</p>
+    </div>
+    <div class="c2b">
+      <a href="tel:+14137470300" class="cb-l">☎ Call Now</a>
+      <a href="https://www.google.com/maps?cid=2053204815858447116" class="cb-g" target="_blank" rel="noopener">📍 Directions</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAP -->
+<section class="sec nap" id="nap" aria-labelledby="nap-h">
+  <div class="wrap">
+    <div class="sh reveal">
+      <span class="tag">Find Us</span>
+      <h2 id="nap-h">Our Business <em>Details</em></h2>
+      <div class="div"></div>
+    </div>
+    <div class="nap-g reveal">
+      <div class="nap-info">
+        <h3>Dream Decor Springfield</h3>
+        <div class="nd"><div class="nd-ic">📍</div><div class="nd-t"><strong>Address</strong><span>756 State St, Springfield, MA 01109</span></div></div>
+        <div class="nd"><div class="nd-ic">📞</div><div class="nd-t"><strong>Phone</strong><span><a href="tel:+14137470300">(413) 747-0300</a></span></div></div>
+        <div class="nd"><div class="nd-ic">✉️</div><div class="nd-t"><strong>Email</strong><span><a href="mailto:support@dreamdecor.com">support@dreamdecor.com</a></span></div></div>
+        <div class="nd"><div class="nd-ic">🌐</div><div class="nd-t"><strong>Website</strong><span><a href="https://dreamdecor.com/" target="_blank" rel="noopener">dreamdecor.com</a></span></div></div>
+        <div class="nd" style="align-items:flex-start;">
+          <div class="nd-ic">🕐</div>
+          <div class="nd-t" style="flex:1;">
+            <strong>Business Hours</strong>
+            <div class="hg">
+              <div class="hr"><span class="d">Monday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Tuesday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Wednesday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Thursday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Friday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Saturday</span><span class="t">10 AM – 7 PM</span></div>
+              <div class="hr"><span class="d">Sunday</span><span class="t">11 AM – 5 PM</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="nsoc">
+          <a href="https://www.facebook.com/dreamdecorMA/" target="_blank" rel="noopener" class="sl" aria-label="Facebook">f</a>
+          <a href="https://www.instagram.com/dreamdecorma/" target="_blank" rel="noopener" class="sl" aria-label="Instagram">in</a>
+          <a href="https://www.linkedin.com/company/dreamdecorma" target="_blank" rel="noopener" class="sl" aria-label="LinkedIn">Li</a>
+        </div>
+      </div>
+      <div>
+        <div class="map-box">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2470.3783002757964!2d-72.56651!3d42.111128099999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89e6e7a87e0540b7%3A0x1c7e72e6d45d330c!2sDream%20Decor%20Springfield!5e1!3m2!1sen!2sca!4v1773670160724!5m2!1sen!2sca" width="100%" height="478" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Dream Decor Springfield Location"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQs -->
+<section class="sec faqs" id="faqs" aria-labelledby="faq-h">
+  <div class="wrap">
+    <div class="sh reveal">
+      <span class="tag">Need Help?</span>
+      <h2 id="faq-h">Your Dresser Questions <em>Answered</em></h2>
+      <div class="div"></div>
+    </div>
+    <div class="fq-g reveal">
+
+      <div class="fi">
+        <div class="fq">Can I buy dressers online from Dream Decor?<div class="ft">+</div></div>
+        <div class="fa">Yes! You can browse and purchase our full dresser collection at dreamdecor.com. Our online store is updated regularly with new arrivals, and we offer delivery throughout Massachusetts and Connecticut so your new dresser arrives safely at your door.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">Where is Dream Decor Springfield located?<div class="ft">+</div></div>
+        <div class="fa">Dream Decor Springfield is located at 756 State St, Springfield, MA 01109. We're easily accessible from surrounding communities including Chicopee, Holyoke, Agawam, West Springfield, and Longmeadow — and well worth the drive!</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">What types of dressers do you carry?<div class="ft">+</div></div>
+        <div class="fa">Our dresser collection includes a wide variety of styles and finishes — from six-drawer traditional designs in classic wood tones to modern glam dressers with metallic accents. Whether you're looking for white, black, brown, or contemporary finishes, we have options to suit every bedroom aesthetic and budget.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">Do you offer dresser delivery in Massachusetts?<div class="ft">+</div></div>
+        <div class="fa">Absolutely. We provide professional white-glove furniture delivery throughout Massachusetts and Connecticut. Our experienced delivery teams handle your dresser with care, bring it to your bedroom, and ensure it's set up exactly where you want it.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">What are your showroom hours?<div class="ft">+</div></div>
+        <div class="fa">Our showroom is open Monday through Saturday from 10 AM to 7 PM, and Sunday from 11 AM to 5 PM. We welcome both walk-in visitors and those with appointments — our team is always ready to help you find the perfect dresser.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">How long has Dream Decor been in business?<div class="ft">+</div></div>
+        <div class="fa">Dream Decor was established in 2007 as a family-owned furniture showroom in Springfield, Massachusetts. With over 18 years of experience serving local families, we've built a trusted reputation for quality products, honest pricing, and exceptional customer care across Western MA and CT.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">Do your dressers come assembled or flat-packed?<div class="ft">+</div></div>
+        <div class="fa">Assembly and delivery options vary by product and purchase type. Please contact our team at (413) 747-0300 or support@dreamdecor.com for specific details on assembly for the dresser you're interested in. Our showroom staff is happy to walk you through what to expect before you buy.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">Can I see dressers in person before buying?<div class="ft">+</div></div>
+        <div class="fa">Yes! We strongly encourage you to visit our Springfield showroom at 756 State St, where you can open drawers, feel the materials, and compare finishes side by side. Seeing furniture in person makes a huge difference — and our team is on hand to answer every question.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">Do you carry matching bedroom furniture sets?<div class="ft">+</div></div>
+        <div class="fa">Yes, Dream Decor carries complete bedroom furniture sets including beds, dressers, nightstands, and more. Our team can help you coordinate matching or complementary pieces to create a cohesive, stylish bedroom design that fits your space and budget perfectly.</div>
+      </div>
+
+      <div class="fi">
+        <div class="fq">How do I contact Dream Decor for product questions?<div class="ft">+</div></div>
+        <div class="fa">You can reach us by phone at (413) 747-0300, by email at support@dreamdecor.com, or visit us in person at 756 State St, Springfield, MA 01109. We're also active on Facebook, Instagram, and LinkedIn. Our friendly team is always ready to help you find the perfect dresser.</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer aria-label="Site Footer">
+  <div class="fm">
+    <div class="fb">
+      <img src="https://dreamdecor.com/cdn/shop/files/Screenshot_2025-03-12_at_10.53.46_PM-removebg-preview.png?v=1741802198&width=560" alt="Dream Decor Springfield Logo"/>
+      <p>Family-owned furniture showroom in Springfield, MA since 2007. Quality dressers, bedroom sets, sofas, dining furniture, mattresses, and rugs — serving MA & CT with honest prices and expert care.</p>
+      <div class="fsoc">
+        <a href="https://www.facebook.com/dreamdecorMA/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/dreamdecorma/" target="_blank" rel="noopener" aria-label="Instagram">in</a>
+        <a href="https://www.linkedin.com/company/dreamdecorma" target="_blank" rel="noopener" aria-label="LinkedIn">Li</a>
+      </div>
+    </div>
+    <div class="fc">
+      <h4>Our Products</h4>
+      <ul>
+        <li><a href="" target="_blank" rel="noopener">Living Room Furniture</a></li>
+        <li><a href="" target="_blank" rel="noopener">Dining Room Furniture</a></li>
+        <li><a href="" target="_blank" rel="noopener">Dressers</a></li>
+        <li><a href="" target="_blank" rel="noopener">Bedroom Furniture</a></li>
+        <li><a href="" target="_blank" rel="noopener">Mattresses</a></li>
+        <li><a href="" target="_blank" rel="noopener">Rugs</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Our Dressers</a></li>
+        <li><a href="#testimonials">Reviews</a></li>
+        <li><a href="#why">Why Choose Us</a></li>
+        <li><a href="#faqs">FAQs</a></li>
+        <li><a href="#nap">Contact Us</a></li>
+      </ul>
+    </div>
+    <div class="fc">
+      <h4>Store Hours</h4>
+      <ul>
+        <li class="fhr"><span>Mon – Sat</span><span>10AM–7PM</span></li>
+        <li class="fhr"><span>Sunday</span><span>11AM–5PM</span></li>
+      </ul>
+      <div style="margin-top:16px;">
+        <div style="font-size:12px;color:rgba(245,242,238,0.48);margin-bottom:6px;">📍 756 State St, Springfield, MA 01109</div>
+        <div style="font-size:12px;color:rgba(245,242,238,0.48);margin-bottom:5px;">📞 <a href="tel:+14137470300" style="color:var(--clay-lt);">(413) 747-0300</a></div>
+        <div style="font-size:12px;color:rgba(245,242,238,0.48);">✉️ <a href="mailto:support@dreamdecor.com" style="color:var(--clay-lt);">support@dreamdecor.com</a></div>
+      </div>
+    </div>
+  </div>
+  <div class="fbot">
+    <span>© 2025 Dream Decor Springfield. All Rights Reserved.</span>
+    <span>Family-Owned Furniture Showroom · Springfield, Massachusetts</span>
+    <span><a href="" target="_blank" rel="noopener">dreamdecor.com</a></span>
+  </div>
+</footer>
+
+<a href="#hdr" class="btt" id="btt" aria-label="Back to top">↑</a>
+
+<script>
+  // Header
+  const hdr = document.getElementById('hdr');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 55);
+    document.getElementById('btt').classList.toggle('visible', window.scrollY > 380);
+  });
+
+  // Hamburger
+  document.getElementById('ham').addEventListener('click', () => {
+    const nav = document.querySelector('nav');
+    const open = nav.style.display === 'flex';
+    Object.assign(nav.style, {
+      display: open ? 'none' : 'flex',
+      position:'absolute', top:'72px', left:'0', right:'0',
+      background:'var(--bg)', flexDirection:'column',
+      padding:'16px 24px', borderBottom:'1px solid var(--border)',
+      gap:'13px', zIndex:'999'
+    });
+  });
+
+  // Carousel
+  const track = document.getElementById('cTrack');
+  const cards = track.querySelectorAll('.rc');
+  const dotsEl = document.getElementById('cDots');
+  let idx = 0;
+  const vc = () => window.innerWidth <= 860 ? 1 : window.innerWidth <= 1100 ? 2 : 3;
+
+  function buildDots() {
+    dotsEl.innerHTML = '';
+    const total = Math.ceil(cards.length / vc());
+    for (let i = 0; i < total; i++) {
+      const d = document.createElement('div');
+      d.className = 'dot' + (i === 0 ? ' active' : '');
+      d.onclick = () => go(i);
+      dotsEl.appendChild(d);
+    }
+  }
+  function go(i) {
+    const v = vc(), max = Math.ceil(cards.length / v) - 1;
+    idx = Math.max(0, Math.min(i, max));
+    track.style.transform = `translateX(-${idx * v * (cards[0].offsetWidth + 20)}px)`;
+    document.querySelectorAll('.dot').forEach((d, j) => d.classList.toggle('active', j === idx));
+  }
+  document.getElementById('nextB').onclick = () => { const max = Math.ceil(cards.length / vc()) - 1; go(idx < max ? idx + 1 : 0); };
+  document.getElementById('prevB').onclick = () => { const max = Math.ceil(cards.length / vc()) - 1; go(idx > 0 ? idx - 1 : max); };
+  let ap = setInterval(() => { const max = Math.ceil(cards.length / vc()) - 1; go(idx < max ? idx + 1 : 0); }, 5200);
+  track.addEventListener('mouseenter', () => clearInterval(ap));
+  track.addEventListener('mouseleave', () => { ap = setInterval(() => { const max = Math.ceil(cards.length / vc()) - 1; go(idx < max ? idx + 1 : 0); }, 5200); });
+  buildDots();
+  window.addEventListener('resize', () => { buildDots(); go(0); });
+
+  // FAQs
+  document.querySelectorAll('.fq').forEach(q => {
+    q.onclick = () => {
+      const fi = q.parentElement, was = fi.classList.contains('open');
+      document.querySelectorAll('.fi').forEach(f => f.classList.remove('open'));
+      if (!was) fi.classList.add('open');
+    };
+  });
+
+  // Reveal
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 70); obs.unobserve(e.target); }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
